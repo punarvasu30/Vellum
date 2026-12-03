@@ -1,0 +1,6 @@
+{
+  "name": "Vellum",
+  "description": "Tailored cover letter studio that crafts role-specific letters from your resume, job description or URL, and reference PDF format with live editing and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
